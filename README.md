@@ -51,8 +51,9 @@ follows.
 
 ## About this repository
 
-This repository is published automatically from the Steal My Slop website, so pull requests here
-would be overwritten. Found a bug or want a block? [Open an issue](https://github.com/99-Bays-LLC/blocks/issues).
+This repository is published automatically from the Steal My Slop website. Changes made directly
+here are overwritten on the next sync, so a pull request won't stick. Found a bug or want a block?
+[Open an issue](https://github.com/99-Bays-LLC/blocks/issues).
 
 ## License
 
