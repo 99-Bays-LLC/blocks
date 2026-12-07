@@ -1,6 +1,6 @@
 # Steal My Slop Blocks
 
-Free website sections for [shadcn/ui](https://ui.shadcn.com) projects, with real, specific copy
+Free website sections for React and Tailwind CSS 4 projects, with real, specific copy
 instead of lorem ipsum. One file each, no dependencies, and they use your theme's colors.
 
 **Live previews (phone and desktop, light and dark): [blocks.stealmyslop.com](https://blocks.stealmyslop.com)**
@@ -18,7 +18,7 @@ instead of lorem ipsum. One file each, no dependencies, and they use your theme'
 
 ## Install
 
-You need a React + Tailwind CSS 4 project set up with shadcn/ui (`npx shadcn@latest init`, which installs Tailwind 4). The blocks use Tailwind 4 class names. Then pick one:
+You need a React + Tailwind CSS 4 project. The blocks use Tailwind 4 class names. Then pick one, using the install command below:
 
 ```bash
 # From the website
@@ -45,7 +45,7 @@ top of the file.
 
 ## Colors
 
-Blocks only use shadcn/ui's color names: `background`, `foreground`, `primary`,
+Blocks only use these theme color names: `background`, `foreground`, `primary`,
 `primary-foreground`, `muted`, `muted-foreground` and `border`. Change your theme and every block
 follows.
 
